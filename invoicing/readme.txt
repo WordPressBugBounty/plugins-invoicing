@@ -3,8 +3,8 @@ Contributors: stiofansisland, paoltaia, ayecode, Ismiaini, picocodes
 Donate link: https://www.ko-fi.com/stiofan
 Tags:  payments, invoicing, Paypal, Stripe, payment
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 2.8.69
+Tested up to: 7.2
+Stable tag: 2.8.70
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -145,6 +145,14 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 9. Single invoice view page.
 
 == Changelog ==
+
+= 2.8.70 - 2026-12-09 =
+* Receipt page shows broken for overdue unpaid invoices - FIXED
+* Manually renewing a subscription did not save a transaction ID on the renewal invoice - FIXED
+* Refunding an invoice from the admin kept loading the page after the redirect - FIXED
+* Connecting PayPal could clear the saved PayPal email when PayPal did not return account details - FIXED
+* Payment processing page escapes its redirect URL - FIXED
+* Update AUI 0.2.61 and AyeCode Connect Helper 1.0.6 - UPDATED
 
 = 2.8.69 - 2026-12-03 =
 * Guest checkout could overwrite a registered user's saved address - FIXED/SECURITY
